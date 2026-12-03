@@ -18,7 +18,7 @@ export const translations: Translations = {
     "hero.titleSuffix": "",
     "hero.aboutTitle": "sobre_mim",
     "hero.aboutText":
-      "Sou desenvolvedor backend de 24 anos, com foco em Node.js e seus frameworks. Formado em Ciência da Computação no Instituto Federal Goiano - Campus Morrinhos. Cultivo uma duradoura paixão e curiosidade pela tecnologia desde criança.",
+      "Sou desenvolvedor FullStack de 24 anos, com foco em Node.js e React. Bacharel em Ciência da Computação pelo Instituto Federal Goiano - Campus Morrinhos. Cultivo uma duradoura paixão e curiosidade pela tecnologia desde criança.",
     "hero.contact": "contato",
 
     // Tech Stack
@@ -27,7 +27,7 @@ export const translations: Translations = {
     // Projects
     "projects.title": "Projetos",
     "projects.sistemac.description":
-      "ERP fullstack em produção para restaurantes e varejo. Mantenho 3 serviços (Node/Express/MySQL, React, bot WhatsApp com NLP) com mais de 2.800 testes automatizados. Integrei iFood (homologado 60/60), Efí Bank, Stone POS, logística de motoboy e gateway de pagamento.",
+      "Plataforma de gestão multitenant para restaurantes e bares, em produção, que cobre da venda à nota fiscal: PDV, mesas, totem de autoatendimento, loja online e pedidos por WhatsApp e iFood em um só painel. Inclui emissão fiscal, pagamentos por Pix, boleto e maquininha, e integração com serviços de entrega.",
     "projects.bot.description":
       "Bot autoral para Discord sobre língua japonesa. Quiz interativo, persistência de progresso dos usuários e integração com MongoDB. Em produção.",
     "projects.chat.description":
@@ -56,7 +56,7 @@ export const translations: Translations = {
     "hero.titleSuffix": "",
     "hero.aboutTitle": "about_me",
     "hero.aboutText":
-      "I'm a 24-year-old backend developer focused on Node.js and its frameworks. I hold a Computer Science degree from Instituto Federal Goiano - Campus Morrinhos. I've nurtured a lasting passion and curiosity for technology since I was a child.",
+      "I'm a 24-year-old Full Stack developer focused on Node.js and React, with a Bachelor's degree in Computer Science from Instituto Federal Goiano (Morrinhos campus). I've had a lasting passion and curiosity for technology since childhood.",
     "hero.contact": "contact",
 
     // Tech Stack
@@ -65,7 +65,7 @@ export const translations: Translations = {
     // Projects
     "projects.title": "Projects",
     "projects.sistemac.description":
-      "Fullstack ERP in production for restaurants and retail. I maintain 3 services (Node/Express/MySQL, React, WhatsApp bot with NLP) with 2,800+ automated tests. Integrated iFood (approved 60/60), Efí Bank, Stone POS, delivery logistics and payment gateway.",
+      "A multi-tenant management platform for restaurants and bars, running in production, covering everything from the sale to the tax invoice: POS, table service, self-service kiosk, online store, and WhatsApp and iFood orders in a single dashboard. It includes electronic tax invoicing, payments via Pix, boleto (Brazilian bank slip) and card terminals, and integration with delivery services.",
     "projects.bot.description":
       "Original Discord bot for Japanese language learners. Interactive quiz, user progress persistence and MongoDB integration. In production.",
     "projects.chat.description":
